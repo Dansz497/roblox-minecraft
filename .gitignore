@@ -1,0 +1,19 @@
+# Local reference sources & third-party samples (do not commit)
+minecraft-src-1.21.1/
+bedrock-samples/
+
+# Local agent skills
+skills/
+
+# Generated Roblox Studio place files
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+Thumbs.db
